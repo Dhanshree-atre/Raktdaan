@@ -3,6 +3,9 @@
 A modern and responsive Blood Donation Web Application built using **React.js**, **Vite**, and **Tailwind CSS**.
 The platform helps connect blood donors with patients and hospitals during emergencies through a simple and user-friendly interface.
 
+🔴 **Live Demo:**
+https://raktdaan1.netlify.app/
+
 ---
 
 # 🌟 Overview
@@ -45,15 +48,15 @@ The application focuses on:
 
 # 🛠️ Technology Stack
 
-| Technology       | Usage                       |
-| ---------------- | --------------------------- |
-| React.js         | Frontend Library            |
-| JavaScript       | Application Logic           |
-| Vite             | Fast Development Build Tool |
-| Tailwind CSS     | Styling Framework           |
-| React Router DOM | Routing                     |
-| Lucide React     | Icons                       |
-| ESLint           | Code Quality                |
+| Technology   | Usage                       |
+| ------------ | --------------------------- |
+| React        | Frontend Library            |
+| JavaScript   | Application Logic           |
+| Vite         | Fast Development Build Tool |
+| Tailwind CSS | Styling Framework           |
+| React Router | Routing                     |
+| Lucide       | Icons                       |
+| ESLint       | Code Quality                |
 
 ---
 
@@ -131,7 +134,3 @@ npm run build     # Create production build
 This project aims to support blood donation awareness and help people quickly find blood donors during emergencies.
 
 > “Donate Blood, Save Lives.”
-
----
-
-
